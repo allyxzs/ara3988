@@ -1,0 +1,33 @@
+{
+ "n": 3988,
+ "name": "Credit Diary",
+ "function": "financial diary of credit & score with timeline, milestones and monthly retrospective",
+ "palette": "#bef264",
+ "layout": "dial",
+ "port": 39880,
+ "defaults": [
+  48.0,
+  3.0,
+  2400.0,
+  2000.0
+ ],
+ "result": [
+  400.0,
+  133.33,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"8\"/><text x=\"60\" y=\"76\" font-size=\"42\" text-anchor=\"middle\" fill=\"#bef264\" font-family=\"sans-serif\" font-weight=\"bold\">$</text></svg>"
+}
