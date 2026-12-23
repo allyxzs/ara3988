@@ -1,0 +1,10 @@
+name: ara3988
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Credit Diary — financial diary of credit & score with timeline, milestones and monthly retrospective (ARA 3988, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3988:
+    main: src/main.cr
